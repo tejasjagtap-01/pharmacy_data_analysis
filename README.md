@@ -14,6 +14,21 @@ https://github.com/user-attachments/assets/b0fe78fe-4d53-42dd-a205-04d24ad286e6
 ### Tools: SQL · Python · Power BI  
 ---
 
+## Quick Overview
+
+1. **Why It Was Required (Business Problem):**
+   After local Pune pharmacy owners declined sharing private sales data, this project engineered a production-grade retail pharmacy intelligence system across **100+ stores** and **62,140 transactions** to solve discounting leakage, seasonal stockouts, and store-level variance.
+
+2. **How It Was Found (Methodology & Pipeline):**
+   Standardized multi-year pharmacy schemas in **SQL**, ran seasonality, promo-vs-standard margin, and basket-size profiling in **Python (Pandas)**, and deployed a two-page **Power BI** executive report with custom **DAX** measures.
+
+3. **What It Found (Key Analytical Insights):**
+   Across **$8.63M revenue** and **28.0% gross margin ($2.42M profit)**, Q3 generates a repeatable **+$240K (+9.1%)** uplift over Q1. Promotional campaigns erode gross margin by **9.0 percentage points** (**19.9% vs. 28.9%**), leaving **37 cents** of profit on the table per promo dollar. Top stores outperform bottom stores by **18.4%**, while baskets average **$138.95** across **7.2 units**.
+
+4. **Business Benefits of the Data (Impact):**
+   Protects profit via a **25% minimum promo margin floor**, captures **$240K+ annually** through 12-week Q3 inventory pre-positioning, closes store performance gaps via operational audits, and unlocks **$215K+ per year** from a **5% cross-sell basket lift**.
+
+---
 # 🔍 Exploratory Data Analysis (EDA) in Python: PharmaRetail Dataset
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)

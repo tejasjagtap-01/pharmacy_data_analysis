@@ -284,3 +284,4 @@ I am a **Data Analytics learner** focused on bridging the gap between robust dat
 
 ## 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
+* **Note:** Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included 

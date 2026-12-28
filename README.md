@@ -14,6 +14,18 @@ https://github.com/user-attachments/assets/b0fe78fe-4d53-42dd-a205-04d24ad286e6
 ### Tools: SQL · Python · Power BI  
 ---
 
+## Repository Structure
+
+```text
+pharmacy_data_analysis/
+├── pharmacy_project.ipynb/          # Jupyter Notebook & 5 exploratory visualizations
+├── Pharmacy SQL Files.sql/        # PostgreSQL schema, business queries & reporting views
+├── powerbi_dashboard/   # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
+└── README.md               # Project documentation & key findings
+```
+
+---
+
 ## Quick Overview
 
 1. **Why It Was Required (Business Problem):**
@@ -269,7 +281,7 @@ Rather than treating this as a dead end, I sourced a comparable pharmacy dataset
 
 The goal was not just a portfolio piece. It was a business-ready analytical product.
 
---
+---
 
 ## 10. 👤 Contact & Connect
 

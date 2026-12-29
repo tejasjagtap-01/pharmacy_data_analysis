@@ -22,3 +22,10 @@ https://github.com/user-attachments/assets/0db93b52-1c5d-40da-94bf-ccd1c47bb624
 <img width="1597" height="780" alt="Pharmacy_Data_Analysis_Image2" src="https://github.com/user-attachments/assets/c5cfa85d-c18c-42d3-b995-c2eb0779af0d" />
 
 ---
+
+* **2025 Filter :** Filters to 2025 with higher growth at $4.41M revenue, $1.24M profit, and 228K units sold ($99.63 avg cost), maintaining strong demand from Q2 ($1,127K) through Q4 ($1,133K) with `PH0073` entering the top 3.
+
+<img width="1594" height="783" alt="Pharmacy_Data_Analysis_Image3" src="https://github.com/user-attachments/assets/b105415c-8fa0-4677-a5c2-abff008f6c19" />
+
+---
+

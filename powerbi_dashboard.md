@@ -1,4 +1,5 @@
-* Note: Built in Power BI Desktop. Since public web publishing requires a paid Power BI Service license, a full-resolution screenshot, demo GIF, and the source `.pbix` file are included in `/03_powerbi_dashboard` for local exploration.
+* Note: Built in Power BI Desktop. Since public web publishing requires a paid Power BI Service license, a full-resolution screenshot, demo GIF, and the source `.pbix` file are included in `/powerbi_dashboard` for local exploration.
+
 ---
 ## Interactive Dashboard Preview
 
@@ -35,3 +36,8 @@ https://github.com/user-attachments/assets/0db93b52-1c5d-40da-94bf-ccd1c47bb624
 
 ---
 
+* **Promo Code Used Filter :** Isolates discounted orders totaling $911.30K revenue and $181.57K profit across 52K units ($98.20 avg cost), highlighting a lower ~19.9% margin due to promotional discounting.
+
+<img width="1597" height="791" alt="Pharmacy_Data_Analysis_Image5" src="https://github.com/user-attachments/assets/faace55c-5ab0-4bff-b1cd-57c70da70dd9" />
+
+---

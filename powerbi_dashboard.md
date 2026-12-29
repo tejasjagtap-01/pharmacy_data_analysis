@@ -16,3 +16,9 @@ https://github.com/user-attachments/assets/0db93b52-1c5d-40da-94bf-ccd1c47bb624
 <img width="1597" height="785" alt="Pharmacy_Data_Analysis_Image1" src="https://github.com/user-attachments/assets/66124e56-8bd4-4112-b752-5c9472428cda" />
 
 ---
+
+* **2024 Filter :** Isolates 2024 performance at $4.22M revenue, $1.18M profit, and 218K units sold ($100.35 avg cost), showing a sharp Q3 revenue spike ($1,120K) followed by a Q4 dip ($1,051K).
+
+<img width="1597" height="780" alt="Pharmacy_Data_Analysis_Image2" src="https://github.com/user-attachments/assets/c5cfa85d-c18c-42d3-b995-c2eb0779af0d" />
+
+---

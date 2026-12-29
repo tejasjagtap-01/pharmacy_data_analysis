@@ -7,3 +7,12 @@
 https://github.com/user-attachments/assets/0db93b52-1c5d-40da-94bf-ccd1c47bb624
 
 ---
+
+### Dashboard Screenshots
+---
+
+* **All Years & Promo Codes Overview :** Displays the full baseline across both years with $8.63M in total revenue, $2.42M in total profit (446K units sold, $99.98 avg product cost), peaking in Q3 ($2,241K) and led by `PH0095`, `PH0023`, and `PH0058` ($480,750.96 combined)
+
+<img width="1597" height="785" alt="Pharmacy_Data_Analysis_Image1" src="https://github.com/user-attachments/assets/66124e56-8bd4-4112-b752-5c9472428cda" />
+
+---

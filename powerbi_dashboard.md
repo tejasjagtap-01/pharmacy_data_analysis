@@ -29,3 +29,9 @@ https://github.com/user-attachments/assets/0db93b52-1c5d-40da-94bf-ccd1c47bb624
 
 ---
 
+* **No Promo Code Filter :** Shows full-price transactions generating the bulk of the business ($7.72M revenue, $2.24M profit, 394K units sold) at a healthier ~29.0% profit margin and $100.22 average product cost.
+
+<img width="1592" height="785" alt="Pharmacy_Data_Analysis_Image4" src="https://github.com/user-attachments/assets/a581a69e-0bba-4968-8dd0-4bce920a718c" />
+
+---
+

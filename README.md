@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/b0fe78fe-4d53-42dd-a205-04d24ad286e6
 ### Scope: Multi-location pharmacy network | 100+ pharmacy IDs  
 ### Tools: SQL · Python · Power BI  
 ---
-**Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /03_powerbi_dashboard for local exploration.**
+**Note: Built in Power BI Desktop. Because public web publishing requires an organizational Power BI Service license, a full-resolution screenshot, an interactive GIF walkthrough, and the source .pbix file are included in /powerbi_dashboard for local exploration.**
 
 ## Repository Structure
 
